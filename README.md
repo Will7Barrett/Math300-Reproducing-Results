@@ -1,2 +1,2 @@
 # Math300-Reproducing-Results
-I moved to Atlanta to study DL math
+This is the readme I have nothing to say at the moment.
